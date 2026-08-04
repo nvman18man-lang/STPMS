@@ -1,0 +1,6 @@
+{
+  "name": "STPMS - Scientific Task Management",
+  "description": "Personal scientific task management system integrating GTD, Eisenhower Matrix, OKRs, Agile Sprint, Time-blocking Pomodoro, and Agentic AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
